@@ -1,0 +1,19 @@
+title: Lyuzhang Li
+first_name: Lyuzhang
+last_name: Li
+email: lyuzhangli625@gmail.com
+github_username: llz3724
+url: https://llz3724.github.io
+baseurl: ""
+timezone: Asia/Shanghai
+description: Lyuzhang Li, computer science undergraduate at Zhejiang University working on embodied AI and mobile manipulation.
+permalink: /blog/:year/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude: [README.md, LICENSE-al-folio, vendor]
+excerpt_separator: ""
+cv: /files/Lyuzhang_Li_CV.pdf

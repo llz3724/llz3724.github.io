@@ -1,0 +1,14 @@
+---
+layout: default
+title: Research
+permalink: /research/
+---
+<h1>Research</h1>
+{% for project in site.data.research %}
+  <section>
+    <h2>{{ project.title }}</h2>
+    <p class="post-meta">ZJU3DV · {{ project.dates }}</p>
+    <p>{{ project.summary }}</p>
+    <small>{{ project.advisors }}</small>
+  </section>
+{% endfor %}

@@ -1,0 +1,44 @@
+---
+layout: default
+---
+<h1>Welcome!</h1>
+{{ content }}
+<section id="research">
+  <h2>Research interests</h2>
+  <p><strong>RSI (Recursive Self-Improvement)</strong><br>How can agents improve their own ability to learn and solve problems over time?</p>
+  <ul class="research-directions">
+    <li>From research automation to autonomous AI researchers</li>
+    <li>Learning skills from diverse experiences across formats and modalities</li>
+    <li>Multi-agent collaboration as a new form of test-time scaling</li>
+    <li>Evaluating genuine gains beyond hardcoded rules, magic numbers, and overfitting</li>
+    <li>Open-ended problem solving</li>
+  </ul>
+  <p><strong>Robot Use Agent</strong><br>How can agents learn to use different robots to achieve goals in the physical world?</p>
+  <ul class="research-directions">
+    <li>High-DoF dexterous manipulation</li>
+    <li>Deformable object manipulation (cables, ropes, and cloth)</li>
+    <li>Inference latency and cost</li>
+    <li>Overlap between reasoning and action</li>
+    <li>Observation staleness</li>
+    <li>Safe human-robot collaboration guided by human intent and preferences</li>
+  </ul>
+  <p><strong>Agent Post-Training</strong><br>How can post-training help agents reason, plan, and act reliably in unfamiliar situations?</p>
+  <ul class="research-directions">
+    <li>Training data and environments</li>
+    <li>Open-ended tasks</li>
+  </ul>
+</section>
+<section id="experience">
+  <h2>Experience</h2>
+  <p class="row"><strong>Research Intern at <a href="https://www.zju3dv.com/">ZJU3DV</a></strong><span>May 2025 to present</span></p>
+  {% for project in site.data.research %}
+    <p>{{ project.title }}<br><small>{{ project.advisors }}</small></p>
+  {% endfor %}
+  <a href="{{ '/research/' | relative_url }}">Research projects →</a>
+</section>
+{% if page.latest_posts.enabled %}
+  <section>
+    <div class="row"><h2>Latest posts</h2><a href="{{ '/blog/' | relative_url }}">All posts →</a></div>
+    {% include latest_posts.liquid %}
+  </section>
+{% endif %}

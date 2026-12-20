@@ -1,0 +1,8 @@
+- title: Self-improving agents for mobile manipulation
+  dates: Nov 2025 – present
+  summary: How can a robot reuse a skill written for a different robot? I study how coding agents can reconstruct and adapt existing robotics code to suit a household task and the physical constraints of the robot performing it.
+  advisors: Advised by Prof. Ruizhan Hu and Prof. Sida Peng
+- title: Spatial reasoning in visual question answering
+  dates: May – Nov 2025
+  summary: I helped build a post-training pipeline for agents that answer questions about spatial relationships in images. I analyzed training runs and model responses to refine the training data and the sequence of training stages.
+  advisors: Advised by Prof. Sida Peng

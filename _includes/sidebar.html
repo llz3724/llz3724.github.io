@@ -1,0 +1,15 @@
+<aside lang="en" aria-label="Profile">
+  <h2>{{ site.title }}</h2>
+  <p>Computer Science undergraduate<br>Zhejiang University</p>
+  <div class="contacts">
+    <a href="mailto:{{ site.email }}" title="{{ site.email }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email
+    </a>
+    <a href="{{ site.cv | relative_url }}" type="application/pdf">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5z M14 2v6h5 M9 12h6 M9 16h6"/></svg>CV (PDF)
+    </a>
+    <a href="https://github.com/{{ site.github_username }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19H7c-3 0-3-3-5-3m7 6v-3q0-2 1-3C1 15 3 7 5 6q-1-2 0-4l4 2q3-1 6 0l4-2q1 2 0 4c2 1 4 9-5 10q1 1 1 3v3"/></svg>GitHub
+    </a>
+  </div>
+</aside>

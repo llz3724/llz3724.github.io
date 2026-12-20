@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<div class="post">
+  <header>
+    <a href="{{ '/blog/' | relative_url }}">← Blog</a>
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-meta">{{ page.date | date: '%B %d, %Y' }}
+      {% for tag in page.tags %} · <a href="{{ '/blog/' | relative_url }}#{{ tag | slugify }}">#{{ tag }}</a>{% endfor %}
+    </p>
+  </header>
+  <article class="post-content">
+    <div id="markdown-content">{{ content }}</div>
+  </article>
+  {% if page.katex %}<small>llz3724 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>{% endif %}
+  <p><a href="{{ '/blog/' | relative_url }}">← All posts</a></p>
+</div>

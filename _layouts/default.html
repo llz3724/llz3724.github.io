@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: page.topic | default: page.title | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% if page.katex %}<link rel="stylesheet" href="{{ '/assets/katex/katex.min.css' | relative_url }}">{% endif %}
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+  <header class="bar">
+    <nav aria-label="Main" lang="en">
+      <a class="brand" href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>{{ site.title }}</a>
+      <a href="{{ '/research/' | relative_url }}" {% if page.url == '/research/' %}aria-current="page"{% endif %}>Research</a>
+      <a href="{{ '/blog/' | relative_url }}" {% if page.url == '/blog/' or page.layout == 'post' %}aria-current="page"{% endif %}>Blog</a>
+      <a href="{{ site.cv | relative_url }}" type="application/pdf">CV</a>
+    </nav>
+  </header>
+  <div class="shell">
+    {% include sidebar.html %}
+    <main>{{ content }}</main>
+  </div>
+  <footer lang="en">© {{ site.time | date: '%Y' }} {{ site.title }} <span>Built with <a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://github.com/alshedivat/al-folio">al-folio</a></span></footer>
+</body>
+</html>
