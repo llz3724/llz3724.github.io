@@ -6,4 +6,4 @@ latest_posts:
 ---
 I'm an undergraduate studying Computer Science and Technology at Zhejiang University (2024-2028 expected).
 
-I'm looking for a summer internship in 2027 and a PhD position starting in fall 2028.
+I'm looking for a summer internship in 2027 (especially at CMU, where I've been admitted to the CSD program) and a PhD position starting in fall 2028.
